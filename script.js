@@ -1,6 +1,11 @@
 const buttons = document.querySelectorAll('[data-filter]');
 const cards = document.querySelectorAll('[data-type]');
 
+const projectCount = document.getElementById('result-count');
+const total = cards.length;
+projectCount.textContent = `[${total}]`;
+projectCount.setAttribute('aria-label', `${total} projects`);
+
 buttons.forEach((button) => {
   button.addEventListener('click', () => {
     buttons.forEach((item) => {
@@ -14,6 +19,9 @@ buttons.forEach((button) => {
       if (!card.hidden) count++;
     });
 
-    document.getElementById('result-count').textContent = `Showing ${count} projects.`;
+    projectCount.textContent = button.dataset.filter === 'all'
+      ? `[${total}]`
+      : `[${count}/${total}]`;
+    projectCount.setAttribute('aria-label', `${count} of ${total} projects`);
   });
 });
