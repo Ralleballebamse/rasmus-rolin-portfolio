@@ -3,7 +3,7 @@ const cards = document.querySelectorAll('[data-type]');
 
 const projectCount = document.getElementById('result-count');
 const total = cards.length;
-projectCount.textContent = `[${total}]`;
+projectCount.textContent = `${total} projects`;
 projectCount.setAttribute('aria-label', `${total} projects`);
 
 buttons.forEach((button) => {
@@ -20,8 +20,8 @@ buttons.forEach((button) => {
     });
 
     projectCount.textContent = button.dataset.filter === 'all'
-      ? `[${total}]`
-      : `[${count}/${total}]`;
+      ? `${total} projects`
+      : `${count} of ${total} projects`;
     projectCount.setAttribute('aria-label', `${count} of ${total} projects`);
   });
 });
