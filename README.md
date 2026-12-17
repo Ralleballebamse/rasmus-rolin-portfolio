@@ -33,9 +33,9 @@ to adjust the palette. Preview changes before committing and pushing to `main`.
 In the repository's **Settings → Pages**, choose **Deploy from a branch**,
 then select **main** and **/ (root)**. Save to publish the static website.
 The expected address after deployment is:
-https://ralleballebamse.github.io/rasmus-rolin-portfolio/
+https://rasmusrolin.github.io/rasmus-rolin-portfolio/
 
 ## Profiles
 
-- [GitHub](https://github.com/Ralleballebamse)
+- [GitHub](https://github.com/rasmusrolin)
 - [LinkedIn](https://www.linkedin.com/in/rasmus-rolin-aa04ab342/)
